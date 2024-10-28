@@ -6,14 +6,14 @@ This is the list of MIPs.
 Identifier  | Title | Author | Related MD | 
 |--------|--------|--------|-------------|
 | [MIP-0](https://github.com/movementlabsxyz/MIP/tree/main/MIP/mip-0)  | This MIP | @l-monninger |  
-| [MIP-1](https://github.com/movementlabsxyz/MIP/tree/l-monninger/entl/MIP/mip-1) | ENTL (Enclave Nonce Time-lock) | @l-monninger | [MD-1](https://github.com/movementlabsxyz/MIP/tree/main/MD/md-1) | 
-
+| [MIP-1](https://github.com/movementlabsxyz/MIP/tree/main/MIP/mip-1) | ENTL (Enclave Nonce Time-lock) | @l-monninger | [MD-1](https://github.com/movementlabsxyz/MIP/tree/main/MD/md-1) | 
+| [MIP-15](https://github.com/movementlabsxyz/MIP/tree/main/movement-gloss/MIP/mip-15) | MG (Movement Glossary) - a process for introducing new glossary terms. | @l-monninger | [MIP-15](https://github.com/movementlabsxyz/MIP/tree/main/MD/mD-15) |
 
 ### Draft
 Identifier | Title | Author | Related MD | 
 |--------|--------|--------|-------------|
 | [MIP-13](https://github.com/movementlabsxyz/MIP/tree/mikhail/suzuka-da-migrations/MIP/mip-13) |Suzuka DA Migrations Format | @mzabaluev |  [MD-13](https://github.com/movementlabsxyz/MIP/tree/mikhail/suzuka-da-migrations/MD/md-13) | 
-| [MIP-15](https://github.com/movementlabsxyz/MIP/tree/l-monninger/movement-gloss/MIP/mip-15) | MG (Movement Glossary) <br> a process for introducing new glossary terms. | @l-monninger | [MD-15](https://github.com/movementlabsxyz/MIP/tree/l-monninger/movement-gloss/MD/md-15), [MG-0](https://github.com/movementlabsxyz/MIP/tree/l-monninger/movement-gloss/MG/mg-0) | 
+[MD-15](https://github.com/movementlabsxyz/MIP/tree/l-monninger/movement-gloss/MD/md-15), [MG-0](https://github.com/movementlabsxyz/MIP/tree/l-monninger/movement-gloss/MG/mg-0) | 
 | [MIP-16](https://github.com/movementlabsxyz/MIP/tree/gas-fee-calculation/MIP/mip-16) | @franck44 | Gas fee structure and calculation | | :x: (3 reviews required) | 
 | [MIP-18](./MIP/mip-18) | Stage 0 Upgradeability and Multisigs | @0xPrimata | |
 | [MIP-20](https://github.com/movementlabsxyz/MIP/blob/0xmovses/bridge-swap/MIP/mip-20/README.md) | Bridge Swap Mechanism | @0xmovses | [MD-20](https://github.com/movementlabsxyz/MIP/tree/0xmovses/bridge-swap/MD/md-20) | 
@@ -33,7 +33,8 @@ This is the list of MDs
 Identifier | Title | Author | Related MIP | 
 |--------|--------|--------|-------------|
 | [MD-0](https://github.com/movementlabsxyz/MIP/tree/main/MD/md-0) | This MD | @l-monninger | |
-| [MD-1](https://github.com/movementlabsxyz/MIP/tree/main/MD/md-0) | Minimize Risk of Compromised Bridge Key without Governance | @l-monninger | [MIP-1](https://github.com/movementlabsxyz/MIP/tree/main/MIP/mip-0)) |
+| [MD-1](https://github.com/movementlabsxyz/MIP/tree/main/MD/md-0) | Minimize Risk of Compromised Bridge Key without Governance | @l-monninger | [MIP-1](https://github.com/movementlabsxyz/MIP/tree/main/MIP/mip-0) |
+| [MD-15](https://github.com/movementlabsxyz/MIP/tree/main/MD/md-15) |  Movement Glossary | @l-monninger | [MIP-15](https://github.com/movementlabsxyz/MIP/tree/main/MIP/mip-15) |
 
 
 ### Draft
@@ -47,7 +48,6 @@ Identifier | Title | Author | Related MIP |
 | [MD-7](https://github.com/movementlabsxyz/MIP/tree/l-monninger/mev/MD/md-7) |  Prevent Suzuka MEV Exploits and Censorship | @l-monninger | | 
 | [MD-13](https://github.com/movementlabsxyz/MIP/tree/mikhail/suzuka-da-migrations/MD/md-13)  |  Suzuka DA Migrations Format | @mzabaluev | [MIP-13](https://github.com/movementlabsxyz/MIP/tree/mikhail/suzuka-da-migrations/MIP/mip-13) | 
 | [MD-14](https://github.com/movementlabsxyz/MIP/tree/primata/bridge-timelock-as-state/MD/md-14) | Bridge Should Use A More Secure Timelock |  @0xPrimata | | 
-| [MD-15](https://github.com/movementlabsxyz/MIP/tree/l-monninger/movement-gloss/MD/md-15) |  Movement Glossary | @l-monninger | [MIP-15](https://github.com/movementlabsxyz/MIP/tree/l-monninger/movement-gloss/MIP/mip-15) |
 | [MD-16](https://github.com/movementlabsxyz/MIP/tree/andygolay/move-on-bitcoin/MD/md-16) |  Move on Bitcoin | @andygolay | | 
 | [MD-17](https://github.com/movementlabsxyz/MIP/blob/6722c67a8434de07c6612e46b5a023b63ad8dcbd/MD/md-17/README.md) | Bridge Fees | @0xPrimata | | 
 | [MD-20](https://github.com/movementlabsxyz/MIP/tree/0xmovses/bridge-swap/MD/md-20) | Bridge swap | @0xmovses| [MD-17](https://github.com/movementlabsxyz/MIP/blob/6722c67a8434de07c6612e46b5a023b63ad8dcbd/MD/md-17/README.md), [MIP-20](https://github.com/movementlabsxyz/MIP/blob/0xmovses/bridge-swap/MIP/mip-20/README.md) | 
