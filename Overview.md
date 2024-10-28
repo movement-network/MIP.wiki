@@ -7,13 +7,13 @@ Identifier  | Title | Author | Related MD |
 |--------|--------|--------|-------------|
 | [MIP-0](https://github.com/movementlabsxyz/MIP/tree/main/MIP/mip-0)  | This MIP | @l-monninger | [MD-0](https://github.com/movementlabsxyz/MIP/tree/main/MD/md-0) | 
 | [MIP-1](https://github.com/movementlabsxyz/MIP/tree/main/MIP/mip-1) | ENTL (Enclave Nonce Time-lock) | @l-monninger | [MD-1](https://github.com/movementlabsxyz/MIP/tree/main/MD/md-1) | 
-| [MIP-15](https://github.com/movementlabsxyz/MIP/tree/main/movement-gloss/MIP/mip-15) | MG (Movement Glossary) - a process for introducing new glossary terms. | @l-monninger | [MIP-15](https://github.com/movementlabsxyz/MIP/tree/main/MD/mD-15) |
+| [MIP-15](https://github.com/movementlabsxyz/MIP/tree/main/movement-gloss/MIP/mip-15) | MG (Movement Glossary) - a process for introducing new glossary terms. | @l-monninger | [MD-15](https://github.com/movementlabsxyz/MIP/tree/main/MD/md-15), [MG-0](https://github.com/movementlabsxyz/MIP/tree/main/MG/mg-0) | 
+ |
 
 ### Draft
 Identifier | Title | Author | Related MD | 
 |--------|--------|--------|-------------|
 | [MIP-13](https://github.com/movementlabsxyz/MIP/tree/mikhail/suzuka-da-migrations/MIP/mip-13) |Suzuka DA Migrations Format | @mzabaluev |  [MD-13](https://github.com/movementlabsxyz/MIP/tree/mikhail/suzuka-da-migrations/MD/md-13) | 
-[MD-15](https://github.com/movementlabsxyz/MIP/tree/l-monninger/movement-gloss/MD/md-15), [MG-0](https://github.com/movementlabsxyz/MIP/tree/l-monninger/movement-gloss/MG/mg-0) | 
 | [MIP-16](https://github.com/movementlabsxyz/MIP/tree/gas-fee-calculation/MIP/mip-16) | @franck44 | Gas fee structure and calculation | | :x: (3 reviews required) | 
 | [MIP-18](./MIP/mip-18) | Stage 0 Upgradeability and Multisigs | @0xPrimata | |
 | [MIP-20](https://github.com/movementlabsxyz/MIP/blob/0xmovses/bridge-swap/MIP/mip-20/README.md) | Bridge Swap Mechanism | @0xmovses | [MD-20](https://github.com/movementlabsxyz/MIP/tree/0xmovses/bridge-swap/MD/md-20) | 
