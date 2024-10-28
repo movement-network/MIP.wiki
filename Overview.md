@@ -27,7 +27,7 @@ This is the list of MIPs.
 | [MIP-27](https://github.com/movementlabsxyz/MIP/blob/primata/mip-27/MIP/mip-27/README.md) | Contract Pipeline |  @0xPrimata | |
 | [MIP-28](https://github.com/movementlabsxyz/MIP/tree/l-monninger/actor-naming-conventions/MIP/mip-n) | Naming Conventions for Movement Protocol Design | @l-monninger | |
 | [MIP-34](https://github.com/movementlabsxyz/MIP/tree/mip/FFS/MIP/mip-34) | Fast-Finality Settlement | @franck44 @apenzk | |
-| [MIP-40](https://github.com/movementlabsxyz/MIP/tree/l-monninger/ab-ffs-decoupled/MIP/mip-40) |  | @l-monninger | [MD-38](https://github.com/movementlabsxyz/MIP/pull/38) |
+| [MIP-40](https://github.com/movementlabsxyz/MIP/tree/l-monninger/ab-ffs-decoupled/MIP/mip-40) | Architectural guide for AB-FFS Decoupled | @l-monninger | [MD-38](https://github.com/movementlabsxyz/MIP/pull/38) |
 
 ## MDs
 
