@@ -5,7 +5,7 @@ This is the list of MIPs.
 ### Accepted
 Identifier  | Title | Author | Related MD | 
 |--------|--------|--------|-------------|
-| [MIP-0](https://github.com/movementlabsxyz/MIP/tree/main/MIP/mip-0)  | This MIP | @l-monninger |  
+| [MIP-0](https://github.com/movementlabsxyz/MIP/tree/main/MIP/mip-0)  | This MIP | @l-monninger | [MD-0](https://github.com/movementlabsxyz/MIP/tree/main/MD/md-0) | 
 | [MIP-1](https://github.com/movementlabsxyz/MIP/tree/main/MIP/mip-1) | ENTL (Enclave Nonce Time-lock) | @l-monninger | [MD-1](https://github.com/movementlabsxyz/MIP/tree/main/MD/md-1) | 
 | [MIP-15](https://github.com/movementlabsxyz/MIP/tree/main/movement-gloss/MIP/mip-15) | MG (Movement Glossary) - a process for introducing new glossary terms. | @l-monninger | [MIP-15](https://github.com/movementlabsxyz/MIP/tree/main/MD/mD-15) |
 
@@ -32,7 +32,7 @@ This is the list of MDs
 ### Accepted
 Identifier | Title | Author | Related MIP | 
 |--------|--------|--------|-------------|
-| [MD-0](https://github.com/movementlabsxyz/MIP/tree/main/MD/md-0) | This MD | @l-monninger | |
+| [MD-0](https://github.com/movementlabsxyz/MIP/tree/main/MD/md-0) | This MD | @l-monninger | | [MIP-0](https://github.com/movementlabsxyz/MIP/tree/main/MIP/mip-0) |
 | [MD-1](https://github.com/movementlabsxyz/MIP/tree/main/MD/md-0) | Minimize Risk of Compromised Bridge Key without Governance | @l-monninger | [MIP-1](https://github.com/movementlabsxyz/MIP/tree/main/MIP/mip-0) |
 | [MD-15](https://github.com/movementlabsxyz/MIP/tree/main/MD/md-15) |  Movement Glossary | @l-monninger | [MIP-15](https://github.com/movementlabsxyz/MIP/tree/main/MIP/mip-15) |
 
