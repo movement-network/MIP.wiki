@@ -10,7 +10,7 @@ Identifier  | Title | Author | Related MD |
 | [MIP-15](https://github.com/movementlabsxyz/MIP/tree/main/movement-gloss/MIP/mip-15) | MG (Movement Glossary) - a process for introducing new glossary terms. | @l-monninger | [MD-15](https://github.com/movementlabsxyz/MIP/tree/main/MD/md-15), [MG-0](https://github.com/movementlabsxyz/MIP/tree/main/MG/mg-0) | 
  |
 
-### Draft
+### Review
 Identifier | Title | Author | Related MD | 
 |--------|--------|--------|-------------|
 | [MIP-13](https://github.com/movementlabsxyz/MIP/tree/mikhail/suzuka-da-migrations/MIP/mip-13) |Suzuka DA Migrations Format | @mzabaluev |  [MD-13](https://github.com/movementlabsxyz/MIP/tree/mikhail/suzuka-da-migrations/MD/md-13) | 
@@ -37,7 +37,7 @@ Identifier | Title | Author | Related MIP |
 | [MD-15](https://github.com/movementlabsxyz/MIP/tree/main/MD/md-15) |  Movement Glossary | @l-monninger | [MIP-15](https://github.com/movementlabsxyz/MIP/tree/main/MIP/mip-15) |
 
 
-### Draft
+### Review
 Identifier | Title | Author | Related MIP | 
 |--------|--------|--------|-------------|
 | [MD-2](https://github.com/movementlabsxyz/MIP/tree/l-monninger/enclave-crash-resistant-keys/MD/md-2) |  Crash-resistant Enclave Keys | @l-monninger | | 
