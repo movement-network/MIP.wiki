@@ -6,12 +6,12 @@ This is the list of MIPs.
 Identifier  | Title | Author | Related MD | 
 |--------|--------|--------|-------------|
 | [MIP-0](https://github.com/movementlabsxyz/MIP/tree/main/MIP/mip-0)  | This MIP | @l-monninger |  
+| [MIP-1](https://github.com/movementlabsxyz/MIP/tree/l-monninger/entl/MIP/mip-1) | ENTL (Enclave Nonce Time-lock) | @l-monninger | [MD-1](https://github.com/movementlabsxyz/MIP/tree/main/MD/md-1) | 
 
 
 ### Draft
 Identifier | Title | Author | Related MD | 
 |--------|--------|--------|-------------|
-| [MIP-1](https://github.com/movementlabsxyz/MIP/tree/l-monninger/entl/MIP/mip-1) | ENTL (Enclave Nonce Time-lock) | @l-monninger | | 
 | [MIP-13](https://github.com/movementlabsxyz/MIP/tree/mikhail/suzuka-da-migrations/MIP/mip-13) |Suzuka DA Migrations Format | @mzabaluev |  [MD-13](https://github.com/movementlabsxyz/MIP/tree/mikhail/suzuka-da-migrations/MD/md-13) | 
 | [MIP-15](https://github.com/movementlabsxyz/MIP/tree/l-monninger/movement-gloss/MIP/mip-15) | MG (Movement Glossary) <br> a process for introducing new glossary terms. | @l-monninger | [MD-15](https://github.com/movementlabsxyz/MIP/tree/l-monninger/movement-gloss/MD/md-15), [MG-0](https://github.com/movementlabsxyz/MIP/tree/l-monninger/movement-gloss/MG/mg-0) | 
 | [MIP-16](https://github.com/movementlabsxyz/MIP/tree/gas-fee-calculation/MIP/mip-16) | @franck44 | Gas fee structure and calculation | | :x: (3 reviews required) | 
@@ -33,6 +33,7 @@ This is the list of MDs
 Identifier | Title | Author | Related MIP | 
 |--------|--------|--------|-------------|
 | [MD-0](https://github.com/movementlabsxyz/MIP/tree/main/MD/md-0) | This MD | @l-monninger | |
+| [MD-1](https://github.com/movementlabsxyz/MIP/tree/main/MD/md-0) | Minimize Risk of Compromised Bridge Key without Governance | @l-monninger | [MIP-1](https://github.com/movementlabsxyz/MIP/tree/main/MIP/mip-0)) |
 
 
 ### Draft
