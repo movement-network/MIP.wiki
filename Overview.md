@@ -39,7 +39,7 @@ This is the list of MDs.
 | Identifier | Title | Author | Related MIP |
 |--------|--------|--------|-------------|
 | [MD-0](https://github.com/movementlabsxyz/MIP/tree/main/MD/md-0) | This MD | @l-monninger | |[MIP-0](https://github.com/movementlabsxyz/MIP/tree/main/MIP/mip-0) |
-| [MD-1](https://github.com/movementlabsxyz/MIP/tree/main/MD/md-0) | Minimize Risk of Compromised Bridge Key without Governance | @l-monninger | [MIP-1](https://github.com/movementlabsxyz/MIP/tree/main/MIP/mip-0) |
+| [MD-1](https://github.com/movementlabsxyz/MIP/tree/main/MD/md-1) | Minimize Risk of Compromised Bridge Key without Governance | @l-monninger | [MIP-1](https://github.com/movementlabsxyz/MIP/tree/main/MIP/mip-0) |
 | [MD-15](https://github.com/movementlabsxyz/MIP/tree/main/MD/md-15) |  Movement Glossary | @l-monninger | [MIP-15](https://github.com/movementlabsxyz/MIP/tree/main/MIP/mip-15) |
 
 ### Review
