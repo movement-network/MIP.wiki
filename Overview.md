@@ -26,7 +26,7 @@ This is the list of MIPs.
 [MIP-25](https://github.com/movementlabsxyz/MIP/blob/andyjsbell/proxy-root/MIP/mip-25/README.md) |  Proxy Aptos Framework for Stage 0 governance | @andyjsbell | |
 | [MIP-27](https://github.com/movementlabsxyz/MIP/blob/primata/mip-27/MIP/mip-27/README.md) | Contract Pipeline |  @0xPrimata | |
 | [MIP-28](https://github.com/movementlabsxyz/MIP/tree/l-monninger/actor-naming-conventions/MIP/mip-n) | Naming Conventions for Movement Protocol Design | @l-monninger | |
-| [MIP-34](hhttps://github.com/movementlabsxyz/MIP/tree/mip/FFS/MIP/mip-34) | Fast-Finality Settlement | @franck44 @apenzk | |
+| [MIP-34](https://github.com/movementlabsxyz/MIP/tree/mip/FFS/MIP/mip-34) | Fast-Finality Settlement | @franck44 @apenzk | |
 
 ## MDs
 
