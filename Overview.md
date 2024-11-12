@@ -20,7 +20,6 @@ This is the list of MIPs.
 | [MIP-16](https://github.com/movementlabsxyz/MIP/tree/gas-fee-calculation/MIP/mip-16) | Gas fee structure and calculation | @franck44 | |
 | [MIP-18](./MIP/mip-18) | Stage 0 Upgradeability and Multisigs | @0xPrimata | |
 | [MIP-20](https://github.com/movementlabsxyz/MIP/blob/0xmovses/bridge-swap/MIP/mip-20/README.md) | Bridge Swap Mechanism | @0xmovses | [MD-20](https://github.com/movementlabsxyz/MIP/tree/0xmovses/bridge-swap/MD/md-20) | 
-| [MIP-21](https://github.com/movementlabsxyz/MIP/tree/primata/bridge-attestors/MIP/mip-21) | Bridge Based on Attestors | @0xPrimata | |
 | [MIP-23](https://github.com/movementlabsxyz/MIP/tree/l-monninger/releases/MIP/mip-n) | Release Conventions for Movement Technologies | @l-monninger | [MD-23](https://github.com/movementlabsxyz/MIP/tree/l-monninger/releases/MD/md-n) |
 [MIP-24](https://github.com/movementlabsxyz/MIP/blob/andyjsbell/unwanted-framework/MIP/mip-24/README.md) | Removal of redundant functionality from framework | @andyjsbell | |
 [MIP-25](https://github.com/movementlabsxyz/MIP/blob/andyjsbell/proxy-root/MIP/mip-25/README.md) |  Proxy Aptos Framework for Stage 0 governance | @andyjsbell | |
@@ -68,6 +67,7 @@ This is the list of MDs.
 | [MD-16](https://github.com/movementlabsxyz/MIP/tree/andygolay/move-on-bitcoin/MD/md-16) |  Move on Bitcoin | @andygolay | |
 | [MD-17](https://github.com/movementlabsxyz/MIP/blob/6722c67a8434de07c6612e46b5a023b63ad8dcbd/MD/md-17/README.md) | Bridge Fees | @0xPrimata | |
 | [MD-20](https://github.com/movementlabsxyz/MIP/tree/0xmovses/bridge-swap/MD/md-20) | Bridge swap | @0xmovses| [MD-17](https://github.com/movementlabsxyz/MIP/blob/6722c67a8434de07c6612e46b5a023b63ad8dcbd/MD/md-17/README.md), [MIP-20](https://github.com/movementlabsxyz/MIP/blob/0xmovses/bridge-swap/MIP/mip-20/README.md) |
+| [MD-21](https://github.com/movementlabsxyz/MIP/tree/primata/bridge-attestors/MD/md-21) | Native Bridge wit Attesters | @0xPrimata | |
 | [MD-23](???) | Define Artifact Releases for Movement Technologies | @l-monninger| [MIP-23](https://github.com/movementlabsxyz/MIP/tree/l-monninger/releases/MIP/mip-n) |
 | [MD-26](https://github.com/movementlabsxyz/MIP/tree/andygolay/md-26/MD/md-26) | User-facing checks | @andygolay | |
 | [MD-30](https://github.com/movementlabsxyz/MIP/blob/4c62ae80b3e72dc7a641ad6f3b06af5f081e450b/MD/md-30/README.md) | Movement Name Service | @0xPrimata | |
