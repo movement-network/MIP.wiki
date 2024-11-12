@@ -33,6 +33,7 @@ This is the list of MIPs.
 | [MIP-47](https://github.com/movementlabsxyz/MIP/pull/47/) | Improve Gas fee collection in phases | @apenzk |  |
 | [MIP-48](https://github.com/movementlabsxyz/MIP/pull/48/) | Aptos Governance - Governed Gas Pool | @0xmovses |  |
 | [MIP-49](https://github.com/movementlabsxyz/MIP/pull/49/) | AB-FFS Governed Rewards and Fees | @l-monninger | [MD-49](https://github.com/movementlabsxyz/MD/pull/49/) |
+| [MIP-50](https://github.com/movementlabsxyz/MIP/pull/50/) | Insured Bridge | @l-monninger | |
 | [MIP-52](https://github.com/movementlabsxyz/MIP/pull/52) | Aptos Gas Pool | @l-monninger | |
 | [MIP-53](https://github.com/movementlabsxyz/MIP/pull/53) | Conventions for Proposing Progressive L2 Models | @l-monninger | |
 | [MIP-54](https://github.com/movementlabsxyz/MIP/pull/54) | The Biarritz Model | @l-monninger | |
