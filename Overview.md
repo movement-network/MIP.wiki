@@ -30,6 +30,9 @@ This is the list of MIPs.
 | [MIP-39](https://github.com/movementlabsxyz/MIP/tree/mip/FFS/MIP/mip-39) | MOVE Token -- Bridge Design | @franck44 | |
 | [MIP-40](https://github.com/movementlabsxyz/MIP/tree/l-monninger/ab-ffs-decoupled/MIP/mip-40) | Architectural guide for AB-FFS Decoupled | @l-monninger | [MD-38](https://github.com/movementlabsxyz/MIP/pull/38) |
 | [MIP-46](https://github.com/movementlabsxyz/MIP/pull/46/) | Security and Fallibility of the Native Bridge | @apenzk |  |
+| [MIP-47](https://github.com/movementlabsxyz/MIP/pull/47/) | Improve Gas fee collection in phases | @apenzk |  |
+| [MIP-48](https://github.com/movementlabsxyz/MIP/pull/48/) | Aptos Governance - Governed Gas Pool | @0xmovses |  |
+| [MIP-49](https://github.com/movementlabsxyz/MIP/pull/49/) | AB-FFS Governed Rewards and Fees | @l-monninger | [MD-49](https://github.com/movementlabsxyz/MD/pull/49/) |
 | [MIP-52](https://github.com/movementlabsxyz/MIP/pull/52) | Aptos Gas Pool | @l-monninger | |
 | [MIP-53](https://github.com/movementlabsxyz/MIP/pull/53) | Conventions for Proposing Progressive L2 Models | @l-monninger | |
 | [MIP-54](https://github.com/movementlabsxyz/MIP/pull/54) | The Biarritz Model | @l-monninger | |
@@ -68,3 +71,7 @@ This is the list of MDs.
 | [MD-26](https://github.com/movementlabsxyz/MIP/tree/andygolay/md-26/MD/md-26) | User-facing checks | @andygolay | |
 | [MD-30](https://github.com/movementlabsxyz/MIP/blob/4c62ae80b3e72dc7a641ad6f3b06af5f081e450b/MD/md-30/README.md) | Movement Name Service | @0xPrimata | |
 | [MD-38](https://github.com/movementlabsxyz/MIP/tree/l-monninger/provisions-for-fixed-token-supply/MD/md-38) | Provide for Atomic Bridge and FFS Usage with Fixed Token Supply | @l-monninger | |
+| [MD-49](https://github.com/movementlabsxyz/MIP/pull/49/) |  Movement L2 Gas Fees | @l-monninger | [MIP-49](https://github.com/movementlabsxyz/MIP/pull/49/) |
+
+
+Movement L2 Gas Fees
