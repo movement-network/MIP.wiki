@@ -29,6 +29,11 @@ This is the list of MIPs.
 | [MIP-34](https://github.com/movementlabsxyz/MIP/tree/mip/FFS/MIP/mip-34) | Fast-Finality Settlement | @franck44 @apenzk | |
 | [MIP-39](https://github.com/movementlabsxyz/MIP/tree/mip/FFS/MIP/mip-39) | MOVE Token -- Bridge Design | @franck44 | |
 | [MIP-40](https://github.com/movementlabsxyz/MIP/tree/l-monninger/ab-ffs-decoupled/MIP/mip-40) | Architectural guide for AB-FFS Decoupled | @l-monninger | [MD-38](https://github.com/movementlabsxyz/MIP/pull/38) |
+| [MIP-46](https://github.com/movementlabsxyz/MIP/pull/46/) | Security and Fallibility of the Native Bridge | @apenzk |  |
+| [MIP-52](https://github.com/movementlabsxyz/MIP/pull/52) | Aptos Gas Pool | @l-monninger | |
+| [MIP-53](https://github.com/movementlabsxyz/MIP/pull/53) | Conventions for Proposing Progressive L2 Models | @l-monninger | |
+| [MIP-54](https://github.com/movementlabsxyz/MIP/pull/54) | The Biarritz Model | @l-monninger | |
+| [MIP-55](https://github.com/movementlabsxyz/MIP/pull/55) | The Bilbao Model | @l-monninger | |
 
 ## MDs
 
