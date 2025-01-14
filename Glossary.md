@@ -1,4 +1,4 @@
-Alphabetically ordered list of terms used in this repository.
+> Alphabetically ordered list of terms used in this repository.
 
 **Blob**  
 The set of transactions that is sent to the the DA before transactions are ordered.
