@@ -1,5 +1,3 @@
-# Glossary
-
 Alphabetically ordered list of terms used in this repository.
 
 **Blob**  
