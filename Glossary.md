@@ -16,6 +16,7 @@ The objective of the Fast-Finality-Settlement (FFS) protocol is to confirm that 
 Token used to pay for fees on L2. Could be \$L2MOVE.
 
 **Governed Gas Pool**
+
 A token pool on L2 that holds the gas token (\$L2MOVE).
 
 **Informer**
