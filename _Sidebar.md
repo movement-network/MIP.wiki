@@ -1,3 +1,3 @@
 ## Content
 
-[Overview](https://github.com/movementlabsxyz/MIP/wiki/Overview)
+[Glossary](https://github.com/movementlabsxyz/MIP/wiki/glossary)
