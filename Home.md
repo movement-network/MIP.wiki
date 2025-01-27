@@ -1,7 +1,7 @@
 Welcome to the MIP wiki!
 
-The Overview of the MIPs and MDs can be found [here](https://movementlabsxyz.github.io/MIP/).
+We link 3 documents here: 
 
-The Glossary can be found [here](https://github.com/movementlabsxyz/MIP/wiki/glossary)
-
-The MIP process decisions can be found here
+- [Overview](https://movementlabsxyz.github.io/MIP/) of the MIPs and MDs
+- [Glossary](https://github.com/movementlabsxyz/MIP/wiki/glossary)
+- [MIP/MD processing](https://github.com/movementlabsxyz/MIP/wiki/MIP-MD-processing): Where the decisions on MIP/MDs are recorded
