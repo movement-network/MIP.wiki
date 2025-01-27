@@ -3,7 +3,7 @@ Below are tables for MDs and MIPs, which record their current processing status.
 ### MD Table
 
 | MD        | Status           | Next step                 | Topic                          | Done? |
-|-----------|------------------|---------------------------|--------------------------------|-------|
+|--------------|------------------|---------------------------|--------------------------------|-------|
 | [MD-2](https://github.com/movementlabsxyz/MIP/pull/2/)  | ⌛ | Review                     | Release process for Movement | Need input |
 | [MD-61](https://github.com/movementlabsxyz/MIP/pull/61/) | ⌛ | Wait for Philippe          | Relayer                      | Prototype implementation probably this week |
 | [MD-91](https://github.com/movementlabsxyz/MIP/pull/91/) | ✅ | Approved                  | MIP                          | ✅ MIP written       |
