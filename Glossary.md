@@ -18,7 +18,7 @@ Token that is not locked and in circulation on L1 or L2.
 **Fastconfirmation**  
 The process of confirming a (sequence of) L2Blocks on L2. > [MIP-34](https://github.com/movementlabsxyz/MIP/blob/mip/FFS/MIP/mip-34/README.md)
 
-**FFS - Fast Finality Settlement**  
+**Fast Finality Settlement (FFS)**  
 The objective of the Fast-Finality-Settlement (FFS) protocol is to confirm that transactions are processed correctly and back this confirmation through crypto-economic security. It does not relate to the ordering of transactions.
 
 **\$GasToken**
@@ -45,7 +45,7 @@ Two chains are present in our architecture: a base chain (or L1) and a second ch
 **\$MOVE**
 ERC-20 type token for the Movement Network with the source contract on L1. See also \$L1MOVE.
 
-**Native Bridge**
+**Native Bridge (NB)**
 Native bridge that permits to exchange of \$L1MOVE into \$L2MOVE, and vice versa. This bridge mints \$L2MOVE.
 
 **Postconfirmation**  
